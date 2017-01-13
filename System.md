@@ -5,5 +5,5 @@
 * [Databasemodell](https://github.com/paultk/min_vakt/wiki/Databasemodell)
 * [Kildekode](https://github.com/paultk/min_vakt/wiki/Kildekode)
 * [Installasjon](https://github.com/paultk/min_vakt/wiki/Installasjon)
-* CI og testing
+* [CI og testing](https://github.com/paultk/min_vakt/wiki/CI-og-testing)
 * [Sikkerhet](https://github.com/paultk/min_vakt/wiki/Sikkerhet)
