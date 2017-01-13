@@ -10,9 +10,22 @@ Når jeg trykker "Logg inn"
 
 Får jeg enten en feilmelding for feil informasjon eller
 
-Så skal jeg bli sendt videre til systemet
+Så blir jeg bli sendt videre til systemet
 
 
 * Se en oversikt over vaktene, slik at jeg kan få en oversikt over mine vakter
+
+Scenario: Se oversikt over vaktene
+
+Gitt at jeg er bruker
+
+Når jeg trykker på ett datofelt
+
+Får jeg informasjon om vakten og muligheten til å registrere fravær, ?, ?
+
+Så sender jeg informasjon til systemet
+
+
+
 * Se arbeidstakeres tilgjengelighet, slik at jeg kan registrere meg på en tilgjengelig vakt
 * Se oversikt over ansattes info, slik at jeg kan få kontakt med de jeg trenger
