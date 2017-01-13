@@ -1,1 +1,1 @@
-Fyll meg inn bby
+![Domenemodell](http://i.imgur.com/DURelBT.jpg)
