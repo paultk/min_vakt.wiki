@@ -1,5 +1,5 @@
-Som bruker
-Ønsker jeg å logge inn på systemet
+Som bruker ønsker jeg å...
+* Logge inn, slik at jeg får tilgang til systemet
 Slik at sjekke og konfigurere vaktene mine
 
 Scenario: logge
