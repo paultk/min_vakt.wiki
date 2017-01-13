@@ -1,3 +1,3 @@
 * [Krav](https://github.com/paultk/min_vakt/wiki/Krav)
-* [Brukertester/modeller](https://github.com/paultk/min_vakt/wiki/Brukertester-modeller)
+* [Brukertester og modeller](https://github.com/paultk/min_vakt/wiki/Brukertester-og-modeller)
 * [System](https://github.com/paultk/min_vakt/wiki/System)
