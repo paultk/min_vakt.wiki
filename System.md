@@ -1,2 +1,2 @@
 * [Arkitektur](https://github.com/paultk/min_vakt/wiki/Arkitektur)
-* Prosjektstruktur
+* [Prosjektstruktur](https://github.com/paultk/min_vakt/wiki/Prosjektstruktur)
