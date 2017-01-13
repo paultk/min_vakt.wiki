@@ -4,16 +4,16 @@ Som administrator ønsker jeg å...
 
 Scenario:
 
-- Skriver inn riktig brukernavn og passord som er knyttet til stillingen administrator.
-- Trykker på knappen logg inn som bringer deg videre til administrator forsiden i web-appen.
-- Skriver du inn feil passord/brukernavn vil du få en feilmelding som forteller deg om akkurat dette.
+Skriver inn riktig brukernavn og passord som er knyttet til stillingen administrator.
+Trykker på knappen logg inn som bringer deg videre til administrator forsiden i web-appen.
+Skriver du inn feil passord/brukernavn vil du få en feilmelding som forteller deg om akkurat dette.
 
 Scenario:
 
-- Hvis man har glemt brukernavn eller passord trykker man på linken "glemt passord/brukernavn?".
-- Linken tar deg videre til en egen side.
-- På denne siden må man fylle inn et brukernavn og email.
-- Trykker så på knappen send for å sende passordet til den oppgitte email-adressen.
+Hvis man har glemt brukernavn eller passord trykker man på linken "glemt passord/brukernavn?".
+Linken tar deg videre til en egen side.
+På denne siden må man fylle inn et brukernavn og email.
+Trykker så på knappen send for å sende passordet til den oppgitte email-adressen.
 
 
 * Opprette brukerkontoer, slik at jeg kan gi nye brukere tilgang til systemet
