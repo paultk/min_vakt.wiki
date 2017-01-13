@@ -1,5 +1,5 @@
-**Welcome to the min_vakt wiki!**
+# minVakt-wiki
 
-* Krav
+* [Krav](https://github.com/paultk/min_vakt/wiki/Krav)
 * Brukertester/modeller
 * System
