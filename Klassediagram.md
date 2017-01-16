@@ -9,7 +9,7 @@
 * [Tilgjengelighet](https://github.com/paultk/min_vakt/wiki/Tilgjengelighet)
 * [Vakt](https://github.com/paultk/min_vakt/wiki/Vakt)
 
-# rest_controllers
+## rest_controllers
 * [AvdelingController](https://github.com/paultk/min_vakt/wiki/AvdelingController)
 * [BrukerController](https://github.com/paultk/min_vakt/wiki/BrukerController)
 * [BrukerVaktController](https://github.com/paultk/min_vakt/wiki/BrukerVaktController)
@@ -20,10 +20,10 @@
 * [TilgjengelighetController](https://github.com/paultk/min_vakt/wiki/TilgjengelighetController)
 * [VaktController](https://github.com/paultk/min_vakt/wiki/VaktController)
 
-#security
+## security
 * [PasswordEncoderGenerator](https://github.com/paultk/min_vakt/wiki/PasswordEncoderGenerator)
 
-#sql_folder
+## sql_folder
 * [DBConnection](https://github.com/paultk/min_vakt/wiki/DBConnection)
 * [SqlCleanup](https://github.com/paultk/min_vakt/wiki/SqlCleanup)
 * [SqlQueries](https://github.com/paultk/min_vakt/wiki/SqlQueries)
