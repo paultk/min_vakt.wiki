@@ -1,1 +1,1 @@
-Fyll meg inn bby
+[Modeller](https://github.com/paultk/min_vakt/wiki/Modeller)
