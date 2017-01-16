@@ -4,24 +4,17 @@
 
 * **Logge inn**, slik at jeg får tilgang til systemet
 
-Scenario 1: logge inn
-
-Gitt at jeg er bruker og har tilføyd brukernavn og passord
-
-Når jeg trykker "Logg inn"
-
-Får jeg enten en feilmelding for feil informasjon eller
-
+Scenario 1: logge inn  
+Gitt at jeg er bruker og har tilføyd brukernavn og passord  
+Når jeg trykker "Logg inn"  
+Får jeg enten en feilmelding for feil informasjon eller  
 Så blir jeg bli sendt videre til systemet  
-Scenario 2: logge inn/glemt passord
 
-Gitt at jeg har en bruker 
-
-Når jeg trykker "Glemt passord"
-
-Får jeg muligheten til å oppgi brukernavn og mail
-
-Så blir det sendt en mail med nytt passord til deg
+Scenario 2: logge inn/glemt passord  
+Gitt at jeg har en bruker   
+Når jeg trykker "Glemt passord"  
+Får jeg muligheten til å oppgi brukernavn og mail  
+Så blir det sendt en mail med nytt passord til deg  
 
 
 
