@@ -44,7 +44,7 @@ Scenario 4: ...
 
 * **Se en oversikt over tilgjengelige vakter og muligheten til å legge ut en vakt**, slik at jeg potensielt kan registrere meg/registrere (på) en tilgjengelig vakt  
 
-Scenario 1: Se en oversikt over tilgjengelige vakter og en månedskalender// Spør Nils angående todelt side 
+Scenario 1: Se en oversikt over tilgjengelige vakter og en månedskalender// Spør Nils angående todelt side  
 Gitt at jeg er en bruker  
 Når jeg trykker på en dato  
 Vil jeg få opp informasjon om tilgjengelige vakter den dagen
