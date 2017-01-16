@@ -1,1 +1,1 @@
-![Arkitektur](http://i.imgur.com/3IIARxN.jpg)
+![Arkitektur](http://i.imgur.com/QyPOZMD.png)
