@@ -1,1 +1,1 @@
-![loggin](http://imgur.com/royEn0N)
+![Loggin](http://i.imgur.com/royEn0N.png)
