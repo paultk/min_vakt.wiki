@@ -1,3 +1,5 @@
+
+***
 ### **Som bruker ønsker jeg å...:**
 
 * **Logge inn**, slik at jeg får tilgang til systemet
@@ -10,9 +12,7 @@ Når jeg trykker "Logg inn"
 
 Får jeg enten en feilmelding for feil informasjon eller
 
-Så blir jeg bli sendt videre til systemet
-
-
+Så blir jeg bli sendt videre til systemet  
 Scenario 2: logge inn/glemt passord
 
 Gitt at jeg har en bruker 
@@ -41,3 +41,5 @@ Så sender jeg informasjon til systemet
 
 * Se arbeidstakeres tilgjengelighet, slik at jeg kan registrere meg på en tilgjengelig vakt
 * Se oversikt over ansattes info, slik at jeg kan få kontakt med de jeg trenger
+
+***
