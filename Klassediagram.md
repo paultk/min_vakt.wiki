@@ -20,10 +20,10 @@
 * [TilgjengelighetController](https://github.com/paultk/min_vakt/wiki/TilgjengelighetController)
 * [VaktController](https://github.com/paultk/min_vakt/wiki/VaktController)
 
-#Security
+#security
 * [PasswordEncoderGenerator](https://github.com/paultk/min_vakt/wiki/PasswordEncoderGenerator)
 
-#SqlFolder
+#sql_folder
 * [DBConnection](https://github.com/paultk/min_vakt/wiki/DBConnection)
 * [SqlCleanup](https://github.com/paultk/min_vakt/wiki/SqlCleanup)
 * [SqlQueries](https://github.com/paultk/min_vakt/wiki/SqlQueries)
