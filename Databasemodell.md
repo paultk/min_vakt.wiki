@@ -1,1 +1,1 @@
-Fyll meg inn bby
+![Databasemodell](http://i.imgur.com/Ck8pBJk.png)
