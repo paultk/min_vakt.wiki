@@ -31,4 +31,4 @@
 
 
 
-* [](https://github.com/paultk/min_vakt/wiki/)
+[](https://github.com/paultk/min_vakt/wiki/)
