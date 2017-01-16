@@ -30,11 +30,28 @@ Når jeg trykker på ett datofelt
 Får jeg informasjon om vakten og muligheten til å registrere fravær, ?, ?  
 Så sender jeg informasjon til systemet  
 
-Scenario 2: Se oversikt over vaktene/legg ut vakt
+Scenario 2: Se oversikt over vaktene/bytt vakt
 Gitt at jeg er bruker
-Når jeg trykker på "Legg ut vakt"
 
-* Se arbeidstakeres tilgjengelighet, slik at jeg kan registrere meg på en tilgjengelig vakt
+Scenario 3: Se oversikt over vaktene/vis profil  
+Gitt at jeg er bruker  
+Når jeg trykker på profil ikonet  
+Vil jeg bli sendt til en egen "profil side"  
+Hvor jeg kan konfigurere min egen profil  
+
+Scenario 4: ...
+
+
+* **Se en oversikt over tilgjengelige vakter og muligheten til å legge ut en vakt**, slik at jeg potensielt kan registrere meg/registrere (på) en tilgjengelig vakt  
+
+Scenario 1: Se en oversikt over tilgjengelige vakter og en månedskalender// Spør Nils angående todelt side 
+Gitt at jeg er en bruker  
+Når jeg trykker på en dato  
+Vil jeg få opp informasjon om tilgjengelige vakter den dagen
+Så kan jeg registrere meg på en tilgjengelig vakt  
+
+Scenario 2: 
+
 * Se oversikt over ansattes info, slik at jeg kan få kontakt med de jeg trenger
 
 ***
