@@ -1,1 +1,1 @@
-Prosjektstruktur her
+I dette prosjektet bruker vi Spring på backend, for å lage REST-kontrollere. På frontend brukes Angular-rammeverket.
