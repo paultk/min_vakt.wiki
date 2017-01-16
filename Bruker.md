@@ -2,7 +2,7 @@
 ***
 ### **Som bruker ønsker jeg å...:**
 
-* **Logge inn**, slik at jeg får tilgang til systemet
+* **Logge inn**, slik at jeg får tilgang til systemet //Slide 1  
 
 Scenario 1: logge inn  
 Gitt at jeg er bruker og har tilføyd brukernavn og passord  
@@ -22,7 +22,7 @@ Når jeg trykker "Husk meg"
 Vil loggin informasjonen være fylt inn fra før av neste gang du logger inn  
 Slik at du slipper å skrive inn info igjen  
 
-* **Se en oversikt over vaktene**, slik at jeg kan få en oversikt over mine vakter
+* **Se en oversikt over vaktene**, slik at jeg kan få en oversikt over mine vakter // 2  
 
 Scenario 1: Se oversikt over vaktene  
 Gitt at jeg er bruker  
@@ -42,7 +42,7 @@ Hvor jeg kan konfigurere min egen profil
 Scenario 4: ...
 
 
-* **Se en oversikt over tilgjengelige vakter og muligheten til å legge ut en vakt**, slik at jeg potensielt kan registrere meg/registrere (på) en tilgjengelig vakt  
+* **Se en oversikt over tilgjengelige vakter og muligheten til å legge ut en vakt**, slik at jeg potensielt kan registrere meg/registrere (på) en tilgjengelig vakt  // 4  
 
 Scenario 1: Se en oversikt over tilgjengelige vakter og en månedskalender// Spør Nils angående todelt side  
 Gitt at jeg er en bruker  
@@ -52,6 +52,14 @@ Så kan jeg registrere meg på en tilgjengelig vakt
 
 Scenario 2: 
 
-* Se oversikt over ansattes info, slik at jeg kan få kontakt med de jeg trenger
+* **Se en oversikt over din egen profil**, slik at du kan få oversikt, samt muligheten til å redigere noe av informasjonen  // 9   
+
+Scenario 1: Se en oversikt over din egen profil/redigere  
+Gitt at jeg er en bruker  
+Når jeg trykker på "Rediger profil"  
+Vil jeg få muligheten til å redigere på noe av informasjonen  
+Slik at jeg kan fylle inn oppdatert informasjonen på min profil   
+
+* Se oversikt over ansattes info, slik at jeg kan få kontakt med de jeg trenger // 6  
 
 ***
