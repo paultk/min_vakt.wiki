@@ -62,4 +62,6 @@ Slik at jeg kan fylle inn oppdatert informasjonen på min profil
 
 * Se oversikt over ansattes info, slik at jeg kan få kontakt med de jeg trenger // 6  
 
+Scenario 1: 
+
 ***
