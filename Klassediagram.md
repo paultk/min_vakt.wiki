@@ -1,6 +1,6 @@
 ## database_classes
 * [Avdeling](https://github.com/paultk/min_vakt/wiki/Avdeling)
-* [Bruker](https://github.com/paultk/min_vakt/wiki/Bruker)
+* [Bruker](https://github.com/paultk/min_vakt/wiki/BrukerDiagram)
 * [BrukerVakt](https://github.com/paultk/min_vakt/wiki/BrukerVakt)
 * [Fravaer](https://github.com/paultk/min_vakt/wiki/Fravaer)
 * [Overtid](https://github.com/paultk/min_vakt/wiki/Overtid)
