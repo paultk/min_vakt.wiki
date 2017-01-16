@@ -13,7 +13,9 @@ Får jeg enten en feilmelding for feil informasjon eller
 Så blir jeg bli sendt videre til systemet
 
 
-* Se en oversikt over vaktene, slik at jeg kan få en oversikt over mine vakter
+
+
+* **Se en oversikt over vaktene**, slik at jeg kan få en oversikt over mine vakter
 
 Scenario: Se oversikt over vaktene
 
