@@ -1,4 +1,4 @@
-# database_classes:
+## database_classes:
 * [Avdeling](https://github.com/paultk/min_vakt/wiki/Avdeling)
 * [Bruker](https://github.com/paultk/min_vakt/wiki/Bruker)
 * [BrukerVakt](https://github.com/paultk/min_vakt/wiki/BrukerVakt)
