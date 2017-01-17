@@ -9,12 +9,65 @@ Når jeg trykker "Logg inn"
 Får jeg enten en feilmelding for feil informasjon eller  
 Så blir jeg bli sendt videre til systemet  
 
-Scenario 2:
+Scenario 2: logge inn/glemt passord  
+Gitt at jeg har en admin bruker   
+Når jeg trykker "Glemt passord"  
+Får jeg muligheten til å oppgi brukernavn og mail  
+Så blir det sendt en mail med nytt passord til meg  
 
-Hvis man har glemt brukernavn eller passord trykker man på linken "glemt passord/brukernavn?".
-Linken tar deg videre til en egen side.
-På denne siden må man fylle inn et brukernavn og email.
-Trykker så på knappen send for å sende passordet til den oppgitte email-adressen.
+Scenario 3: logge inn/husk meg  
+Gitt at jeg er en admin og har tilføyd brukernavn og passord  
+Når jeg trykker "Husk meg"  
+Vil loggin informasjonen være fylt inn fra før av neste gang du logger inn  
+Slik at du slipper å skrive inn info igjen  
+
+* **Se en oversikt over vaktene**, slik at jeg kan få en oversikt over alle de ansattes vakter // 2  
+
+Scenario 1: Se oversikt over vaktene  
+Gitt at jeg er admin  
+Når jeg trykker på ett datofelt  
+Får jeg informasjon over alle vakter og muligheten til å registrere fravær, ?, ?  
+Så sender jeg informasjon til systemet  
+
+Scenario 2: Se oversikt over vaktene/bytt vakt
+Gitt at jeg er bruker
+
+Scenario 3: Se oversikt over vaktene/vis profil  
+Gitt at jeg er en admin  
+Når jeg trykker på profil ikonet  
+Vil jeg bli sendt til en egen "profil side"  
+Hvor jeg kan konfigurere min egen profil  
+
+Scenario 4: ...
+
+* **Se en oversikt over brukere**, slik at jeg kan finne/redigere kontaktinformasjon og oversikt over de ansatte   //  
+
+Scenario 1: Se en oversikt over brukere/søke etter bruker  
+Gitt at jeg er en admin  
+Når jeg fyller inn et navn i søkefeltet og klikker på "Søk"  
+Vil jeg kun få opp brukerinformasjon til de som har et navn som stemmer overens med det som har blitt fylt inn  
+Sånn at jeg kan hente ut den informasjonen jeg trenger  
+
+ 
+
+* **Se en oversikt over tilgjengelige vakter og muligheten til å redigere/legge til vakter/vaktlister**, slik at jeg potensielt kan registrere meg/registrere (på) en tilgjengelig vakt  // 4  
+
+Scenario 1: Se en oversikt over tilgjengelige vakter og en månedskalender// Spør Nils angående todelt side  
+Gitt at jeg er en bruker  
+Når jeg trykker på en dato  
+Vil jeg få opp informasjon om tilgjengelige vakter den dagen
+Så kan jeg registrere meg på en tilgjengelig vakt  
+
+Scenario 2: 
+
+* **Se en oversikt over din egen profil**, slik at du kan få oversikt, samt muligheten til å redigere noe av informasjonen  // 9   
+
+Scenario 1: Se en oversikt over din egen profil/redigere  
+Gitt at jeg er en admin  
+Når jeg trykker på "Rediger profil"  
+Vil jeg få muligheten til å redigere på noe av informasjonen  
+Slik at jeg kan fylle inn oppdatert informasjonen på min profil   
+
 
 
 * Opprette brukerkontoer, slik at jeg kan gi nye brukere tilgang til systemet
