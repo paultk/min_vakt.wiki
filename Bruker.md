@@ -34,13 +34,22 @@ Scenario 2: Se oversikt over vaktene/bytt vakt
 Gitt at jeg er bruker
 
 Scenario 3: Se oversikt over vaktene/vis profil  
-Gitt at jeg er bruker  
+Gitt at jeg er en bruker  
 Når jeg trykker på profil ikonet  
 Vil jeg bli sendt til en egen "profil side"  
 Hvor jeg kan konfigurere min egen profil  
 
 Scenario 4: ...
 
+* **Se en oversikt over brukere å søke etter brukere**, slik at jeg kan finne kontaktinformasjon og oversikt over mine kolleger   //  
+
+Scenario 1: Se en oversikt over brukere/søke etter bruker  
+Gitt at jeg er en bruker  
+Når jeg fyller inn et navn i søkefeltet og klikker på "Søk"  
+Vil jeg kun få opp brukerinformasjon til de som har et navn som stemmer overens med det som har blitt fylt inn  
+Sånn at jeg kan hente ut den informasjonen jeg trenger  
+
+ 
 
 * **Se en oversikt over tilgjengelige vakter og muligheten til å legge ut en vakt**, slik at jeg potensielt kan registrere meg/registrere (på) en tilgjengelig vakt  // 4  
 
