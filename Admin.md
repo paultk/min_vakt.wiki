@@ -1,12 +1,13 @@
-Som administrator ønsker jeg å...
+***
+### **Som bruker ønsker jeg å...:**
 
-* Logge inn, slik at jeg får tilgang til systemet
+* **Logge inn**, slik at jeg får tilgang til systemet //Slide 1  
 
-Scenario 1:
-
-Skriver inn riktig brukernavn og passord som er knyttet til stillingen administrator.
-Trykker på knappen logg inn som bringer deg videre til administrator forsiden i web-appen.
-Skriver du inn feil passord/brukernavn vil du få en feilmelding som forteller deg om akkurat dette.
+Scenario 1: logge inn  
+Gitt at jeg er en admin og har tilføyd brukernavn og passord  
+Når jeg trykker "Logg inn"  
+Får jeg enten en feilmelding for feil informasjon eller  
+Så blir jeg bli sendt videre til systemet  
 
 Scenario 2:
 
