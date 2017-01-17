@@ -41,7 +41,7 @@ Hvor jeg kan konfigurere min egen profil
 
 Scenario 4: ...
 
-* **Se en oversikt over brukere å søke etter brukere**, slik at jeg kan finne kontaktinformasjon og oversikt over mine kolleger   //  
+* **Se en oversikt over brukere**, slik at jeg kan finne kontaktinformasjon og oversikt over mine kolleger   //  
 
 Scenario 1: Se en oversikt over brukere/søke etter bruker  
 Gitt at jeg er en bruker  
