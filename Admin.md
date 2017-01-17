@@ -2,13 +2,13 @@ Som administrator ønsker jeg å...
 
 * Logge inn, slik at jeg får tilgang til systemet
 
-Scenario:
+Scenario 1:
 
 Skriver inn riktig brukernavn og passord som er knyttet til stillingen administrator.
 Trykker på knappen logg inn som bringer deg videre til administrator forsiden i web-appen.
 Skriver du inn feil passord/brukernavn vil du få en feilmelding som forteller deg om akkurat dette.
 
-Scenario:
+Scenario 2:
 
 Hvis man har glemt brukernavn eller passord trykker man på linken "glemt passord/brukernavn?".
 Linken tar deg videre til en egen side.
