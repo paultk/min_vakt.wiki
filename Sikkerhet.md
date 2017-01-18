@@ -7,6 +7,6 @@ PBKDF2 (Password-Based Key Derivation Function 2): brukes for å generere en vel
 
 Passordsystemet håndteres i stor grad via klassen PasswordEncoderGenerator.java, i mappen "security".  
   
-Passord må være på følgende form, slik beskrevet av klienten: "minst 8 tegn som består av store og små bokstaver og inneholde to spesialtegn." Dette garanteres via et regex-mønster som ligger i klassen PasswordEncoderGenerator. Før et passord blir satt eller endres, sammenlignes det med dette mønsteret for å garantere at kravene er oppfylt.  
+Passord må være på følgende form, slik beskrevet av klienten: "minst 8 tegn som består av store og små bokstaver og inneholde to spesialtegn." Dette sjekkes med hjelp av et regex-mønster som ligger i PasswordEncoderGenerator. Før et passord blir satt eller endres, sammenlignes det med dette mønsteret for å garantere at kravene er oppfylt.  
 
 Når et passord lagres, generes en tilfeldig 128-bit salt, som i tur brukes sammen med passordet for å generere en 256-bit hash via algoritmen "PBKDF2WithHmacSHA1" (PBKDF2 with HMAC SHA-1). Hash-en og salt-en returneres som byte-arrays, som så oversettes til strings på heksadesimal form (for å forkorte lengden). Hash-en og salt-en lagres så i databasen i passord-tabellen, sammen med en passord-id for å opprette en kobling med bruker-tabellen. Når en bruker forsøker å logge inn, hentes brukerens salt fra databasen og hashes sammen med det oppgitte passordet. Den resulterende hash-en sammenlignes med den i databasen, og kun hvis de matcher perfekt vil innlogging tillates.
