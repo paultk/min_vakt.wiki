@@ -1,1 +1,3 @@
+![Databasemodell 18/01](http://i.imgur.com/AmP60ht.png)
+
 ![Databasemodell](http://i.imgur.com/Ck8pBJk.png)
