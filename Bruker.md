@@ -73,4 +73,20 @@ Slik at jeg kan fylle inn oppdatert informasjonen på min profil
 
 Scenario 1: 
 
+
+* **Melde ønske om å bytte vakt**, slik at administratoren får beskjed om at jeg vil bytte vakten min //  
+
+Scenario 1: Bytte fra en vakt til en spesifikk annen
+Gitt at jeg er en bruker
+Når jeg trykker på "Meld ønske om å byte vakt"-knappen
+Vil en popupskjerm dukke opp med to kalendere, en hvor man velger vakten man vil bytte fra
+og en hvor man velger vakten man vil bytte til, i tillegg til et utfyllingsskjema med
+tilleggsinformasjon.
+Slik at administrator kan få en melding om ønsket og eventuelt bytte om vaktene.
+
+Scenario 2: Bytte fra en vakt til en uspesifikk annen
+Samme som Scenario 1, bare at "til vakt"-feltet står tomt.
+
 ***
+
+
