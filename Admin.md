@@ -48,7 +48,20 @@ Når jeg fyller inn et navn i søkefeltet og klikker på "Søk"
 Vil jeg kun få opp brukerinformasjon til de som har et navn som stemmer overens med det som har blitt fylt inn  
 Sånn at jeg kan hente ut den informasjonen jeg trenger  
 
- 
+Scenario 2: Se en oversikt over brukere/legge til ny bruker  
+Gitt at jeg er en admin  
+Når jeg trykker på "Legg til bruker" iconet  
+Vil jeg få opp en ny side  
+Hvor jeg kan fylle inn og registrere en ny bruker  
+
+Scenario 3: Se en oversikt over brukere/redigere bruker  
+Gitt at jeg er en admin  
+Når jeg trykker på "Rediger bruker"  
+Vil jeg få opp en ny side  
+Hvor jeg kan redigere på brukerinformasjonen til brukeren  
+
+Scenario 4: Se en oversikt over brukere/slett bruker..  
+
 
 * **Se en oversikt over tilgjengelige vakter og muligheten til å redigere/legge til vakter/vaktlister**, slik at jeg potensielt kan registrere meg/registrere (på) en tilgjengelig vakt  // 4  
 
