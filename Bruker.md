@@ -30,16 +30,23 @@ Når jeg trykker på ett datofelt
 Får jeg informasjon om vakten og muligheten til å registrere fravær, ?, ?  
 Så sender jeg informasjon til systemet  
 
-Scenario 2: Se oversikt over vaktene/bytt vakt
-Gitt at jeg er bruker
-
-Scenario 3: Se oversikt over vaktene/vis profil  
+Scenario 2: Se oversikt over vaktene/vis profil  
 Gitt at jeg er en bruker  
 Når jeg trykker på profil ikonet  
 Vil jeg bli sendt til en egen "profil side"  
 Hvor jeg kan konfigurere min egen profil  
+* **Melde ønske om å bytte vakt**, slik at administratoren får beskjed om at jeg vil bytte vakten min //  
 
-Scenario 4: ...
+Scenario 3: Se oversikt over vaktene/bytte fra en vakt til en spesifikk annen  
+Gitt at jeg er en bruker  
+Når jeg trykker på "Meld ønske om å byte vakt"-knappen  
+Vil en popupskjerm dukke opp med to kalendere, en hvor man velger vakten man vil bytte fra
+og en hvor man velger vakten man vil bytte til, i tillegg til et utfyllingsskjema med
+tilleggsinformasjon.  
+Slik at administrator kan få en melding om ønsket og eventuelt bytte om vaktene.  
+
+Scenario 4: Se oversikt over vaktne/bytte fra en vakt til en uspesifikk annen  
+Samme som Scenario 1, bare at "til vakt"-feltet står tomt.  
 
 * **Se en oversikt over brukere**, slik at jeg kan finne kontaktinformasjon og oversikt over mine kolleger   //  
 
@@ -69,7 +76,7 @@ Når jeg trykker på "Rediger profil"
 Vil jeg få muligheten til å redigere på noe av informasjonen  
 Slik at jeg kan fylle inn oppdatert informasjonen på min profil   
 
-* Se oversikt over ansattes info, slik at jeg kan få kontakt med de jeg trenger // 6  
+* **Se oversikt over ansattes info**, slik at jeg kan få kontakt med de jeg trenger // 6  
 
 Scenario 1: 
 
