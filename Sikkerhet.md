@@ -2,7 +2,7 @@ Sikkerheten i systemet er ivaretatt via Spring Web Security-rammeverket. Sikkerh
 
 PASSORD  
 -- Forklaring av uttrykk --  
-HMACSHA1: en hash-algoritme som bruker SHA-1 (Secure Hash Algorithm 1) i kombinasjon med HMAC(Keyed-Hash Message Authentication Code). Algoritmen blander en hemlig nøkkel med inputpassordet og salt-en, hasher resultatet med SHA-1, blander den resulterende hash-en med den hemlige nøkkelen igjen, hasher dette enda en gang. Denne siste resulterende hash-en er returverdien.
+HMACSHA1: en hash-algoritme som bruker SHA-1 (Secure Hash Algorithm 1) i kombinasjon med HMAC(Keyed-Hash Message Authentication Code). Algoritmen blander en hemlig nøkkel med inputpassordet og salt-en, hasher resultatet med SHA-1, blander den resulterende hash-en med den hemlige nøkkelen igjen, hasher dette enda en gang. Denne siste resulterende hash-en er returverdien.  
 PBKDF2 (Password-Based Key Derivation Function 2): brukes for å generere en veldig sikker hemlig nøkkel. Hver iterasjon genererer en tar passordet, salt-en og den forrige genererte nøkkelen for å generere en ny nøkkel (vi bruker 1000 iterasjoner).
 
 Passordsystemet håndteres i stor grad via klassen PasswordEncoderGenerator.java, i mappen "security".  
