@@ -34,10 +34,9 @@ Scenario 2: Se oversikt over vaktene/vis profil
 Gitt at jeg er en bruker  
 Når jeg trykker på profil ikonet  
 Vil jeg bli sendt til en egen "profil side"  
-Hvor jeg kan konfigurere min egen profil  
-* **Melde ønske om å bytte vakt**, slik at administratoren får beskjed om at jeg vil bytte vakten min //  
+Hvor jeg kan konfigurere min egen profil    
 
-Scenario 3: Se oversikt over vaktene/bytte fra en vakt til en spesifikk annen  
+Scenario 3: Se oversikt over vaktene/melde ønske om å bytte vakt  
 Gitt at jeg er en bruker  
 Når jeg trykker på "Meld ønske om å byte vakt"-knappen  
 Vil en popupskjerm dukke opp med to kalendere, en hvor man velger vakten man vil bytte fra
