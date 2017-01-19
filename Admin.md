@@ -29,8 +29,11 @@ Når jeg trykker på ett datofelt
 Får jeg informasjon over alle vakter og muligheten til å registrere fravær, ?, ?  
 Så sender jeg informasjon til systemet  
 
-Scenario 2: Se oversikt over vaktene/bytt vakt
-Gitt at jeg er bruker
+Scenario 2: Se oversikt over vaktene/legg ut vakt  
+Gitt at jeg er en admin  
+Når jeg trykker på "Legg ut vakt"  
+Vil jeg blir sendt til en egen "Lag vaktliste" side  
+Hvor admin kan registrere ny vaktliste  
 
 Scenario 3: Se oversikt over vaktene/vis profil  
 Gitt at jeg er en admin  
