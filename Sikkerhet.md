@@ -1,4 +1,4 @@
-Sikkerheten i systemet er ivaretatt via Spring Web Security-rammeverket. Sikkerheten består av to hovedkomponenter, passordsystemet og session-validering.  
+Sikkerheten i systemet er ivaretatt via Spring Web Security-rammeverket. Sikkerheten består av to hovedkomponenter, passordsystemet og session-validering. I tillegg bruker alle SQL-forespørsler prepared statements for å unngå SQL injection. Angular 2 beskytter automatisk mot XSS (Cross-Site Scripting).
 
 PASSORD  
 -- Forklaring av uttrykk --  
