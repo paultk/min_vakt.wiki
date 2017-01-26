@@ -1,5 +1,5 @@
 26/01/2017:  
-![Databasemodell 27/01](http://i.imgur.com/YPJ1N3L.png)  
+![Databasemodell 27/01](http://i.imgur.com/OOY1A1X.png)  
 
 
 18/01/2017:  
