@@ -1,3 +1,7 @@
+26/01/2017:  
+![Databasemodell 27/01](http://i.imgur.com/YPJ1N3L.png)  
+
+
 18/01/2017:  
 Databasen er i stor grad bygd rundt "bruker" og "vakt"-tabellen. Alle tabellene er i tredje normalform (3NF), for å unngå overflødig datalagring og å garantere referanseintegritet.  
   
