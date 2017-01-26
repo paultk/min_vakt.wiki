@@ -84,6 +84,30 @@ Når jeg trykker på "Rediger profil"
 Vil jeg få muligheten til å redigere på noe av informasjonen  
 Slik at jeg kan fylle inn oppdatert informasjonen på min profil   
 
+* **Se en oversikt over fravær gitt en dato**, slik at du kan få oversikt, samt muligheten til å registrere fravær med en kommentar på den gitte dagen  
+
+
+Scenario 1: Se en oversikt over fravær gitt en dato/få oversikt over vakter på dato
+Gitt at jeg er en admin  
+Når jeg har fylt inn dato i datofeltet 
+Vil jeg få opp en liste over alle vaktene på den datoen  
+Slik at jeg kan få en oversikt over dagen vakter
+
+Scenario 2: Se en oversikt over fravær gitt en dato/registrer fravær
+Gitt at jeg er en admin  
+Når jeg har trykket på en av vaktene
+Må jeg velge tidsrommet av fraværet  
+Deretter trykket jeg på registrer fravær
+
+
+
+* **Se en oversikt over FAQ**, slik at du kan trykke deg inn på spørsmål du lurer på   // 9   
+
+Scenario 1: Se en oversikt over FAQ/trykke på et "hjelpespørsmål"  
+Gitt at jeg er en admin  
+Når jeg trykker på et "hjelpespørsmål"  
+Vil jeg få opp informasjon som omhandler det spørsmålet
+Sånn at jeg kan lære meg det  
 
 
 * Opprette brukerkontoer, slik at jeg kan gi nye brukere tilgang til systemet
