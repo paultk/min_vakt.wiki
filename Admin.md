@@ -20,7 +20,7 @@ Gitt at jeg er en admin og har tilføyd brukernavn og passord
 Når jeg trykker "Husk meg"  
 Vil loggin informasjonen være fylt inn fra før av neste gang du logger inn  
 Slik at du slipper å skrive inn info igjen  
-
+***
 * **Se en oversikt over vaktene**, slik at jeg kan få en oversikt over alle de ansattes vakter // 2  
 
 Scenario 1: Se oversikt over vaktene  
@@ -42,7 +42,7 @@ Vil jeg bli sendt til en egen "profil side"
 Hvor jeg kan konfigurere min egen profil  
 
 Scenario 4: ...
-
+***
 * **Se en oversikt over brukere**, slik at jeg kan finne/redigere kontaktinformasjon og oversikt over de ansatte   //  
 
 Scenario 1: Se en oversikt over brukere/søke etter bruker  
@@ -65,7 +65,7 @@ Hvor jeg kan redigere på brukerinformasjonen til brukeren
 
 Scenario 4: Se en oversikt over brukere/slett bruker..  
 
-
+***
 * **Se en oversikt over tilgjengelige vakter og muligheten til å redigere/legge til vakter/vaktlister**, slik at jeg potensielt kan registrere meg/registrere (på) en tilgjengelig vakt  // 4  
 
 Scenario 1: Se en oversikt over tilgjengelige vakter og en månedskalender// Spør Nils angående todelt side  
@@ -75,7 +75,7 @@ Vil jeg få opp informasjon om tilgjengelige vakter den dagen
 Så kan jeg registrere meg på en tilgjengelig vakt  
 
 Scenario 2: 
-
+***
 * **Se en oversikt over din egen profil**, slik at du kan få oversikt, samt muligheten til å redigere noe av informasjonen  // 9   
 
 Scenario 1: Se en oversikt over din egen profil/redigere  
@@ -83,7 +83,7 @@ Gitt at jeg er en admin
 Når jeg trykker på "Rediger profil"  
 Vil jeg få muligheten til å redigere på noe av informasjonen  
 Slik at jeg kan fylle inn oppdatert informasjonen på min profil   
-
+***
 * **Se en oversikt over fravær gitt en dato**, slik at du kan få oversikt, samt muligheten til å registrere fravær med en kommentar på den gitte dagen  
 
 
@@ -100,7 +100,7 @@ Må jeg velge tidsrommet av fraværet
 Deretter trykket jeg på registrer fravær
 
 
-
+***
 * **Se en oversikt over FAQ**, slik at du kan trykke deg inn på spørsmål du lurer på   
 
 Scenario 1: Se en oversikt over FAQ/trykke på et "hjelpespørsmål"  
@@ -109,7 +109,7 @@ Når jeg trykker på et "hjelpespørsmål"
 Vil jeg få opp informasjon som omhandler det spørsmålet
 Sånn at jeg kan lære meg det  
 
-
+***
 * Opprette brukerkontoer, slik at jeg kan gi nye brukere tilgang til systemet
 * Se en oversikt over vaktene, slik at jeg kan se hvor vi trenger flere/færre folk
 * Se arbeidstakeres tilgjengelighet, slik at jeg kan hente inn nye folk når jeg trenger det
