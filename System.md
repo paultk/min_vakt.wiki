@@ -1,3 +1,6 @@
+[Opp](https://github.com/paultk/min_vakt/wiki)  
+***
+
 * [Arkitektur](https://github.com/paultk/min_vakt/wiki/Arkitektur)
 * [Prosjektstruktur](https://github.com/paultk/min_vakt/wiki/Prosjektstruktur)
 * [Klassediagram](https://github.com/paultk/min_vakt/wiki/Klassediagram)
