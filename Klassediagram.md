@@ -3,6 +3,7 @@
 * [Bruker](https://github.com/paultk/min_vakt/wiki/BrukerDiagram)
 * [BrukerVakt](https://github.com/paultk/min_vakt/wiki/BrukerVakt)
 * [Fravaer](https://github.com/paultk/min_vakt/wiki/Fravaer)
+* [Melding](https://github.com/paultk/min_vakt/wiki/Melding)
 * [Overtid](https://github.com/paultk/min_vakt/wiki/Overtid)
 * [Passord](https://github.com/paultk/min_vakt/wiki/Passord)
 * [Stilling](https://github.com/paultk/min_vakt/wiki/Stilling)
