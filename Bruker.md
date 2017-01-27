@@ -95,4 +95,13 @@ Samme som Scenario 1, bare at "til vakt"-feltet står tomt.
 
 ***
 
+* **Se en oversikt over FAQ**, slik at du kan trykke deg inn på spørsmål du lurer på   
+
+Scenario 1: Se en oversikt over FAQ/trykke på et "hjelpespørsmål"  
+Gitt at jeg er en admin  
+Når jeg trykker på et "hjelpespørsmål"  
+Vil jeg få opp informasjon som omhandler det spørsmålet
+Sånn at jeg kan lære meg det  
+
+
 
