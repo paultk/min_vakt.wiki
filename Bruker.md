@@ -71,9 +71,9 @@ Scenario 2:
 
 Scenario 1: Se en oversikt over din egen profil/redigere  
 Gitt at jeg er en bruker  
-Når jeg trykker på "Rediger profil"  
-Vil jeg få muligheten til å redigere på noe av informasjonen  
-Slik at jeg kan fylle inn oppdatert informasjonen på min profil   
+Når jeg fyller inn de fyllbare feltene  
+Har jeg muligheten til å trykke på "Rediger profil"    
+Deretter vil den nye informasjonen lagres     
 ***
 * **Se oversikt over ansattes info**, slik at jeg kan få kontakt med de jeg trenger // 6  
 
