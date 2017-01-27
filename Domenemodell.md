@@ -1,1 +1,1 @@
-![Domenemodell](http://i.imgur.com/DURelBT.jpg)
+![Domenemodell](http://i.imgur.com/vR0LYs9.png)
