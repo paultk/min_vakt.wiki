@@ -24,7 +24,11 @@
 * [VaktController](https://github.com/paultk/min_vakt/wiki/VaktController)
 
 ## security
-* [PasswordEncoderGenerator](https://github.com/paultk/min_vakt/wiki/PasswordEncoderGenerator)
+* [Authentication](https://github.com/paultk/min_vakt/wiki/Authentication)
+* [AuthenticationProvider](https://github.com/paultk/min_vakt/wiki/AuthenticationProvider)
+* [PasswordSystemManager](https://github.com/paultk/min_vakt/wiki/PasswordSystemManager)
+* [Token](https://github.com/paultk/min_vakt/wiki/Token)
+* [TokenManager](https://github.com/paultk/min_vakt/wiki/TokenManager)
 
 ## sql_folder
 * [DBConnection](https://github.com/paultk/min_vakt/wiki/DBConnection)
