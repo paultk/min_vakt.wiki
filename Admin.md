@@ -101,7 +101,7 @@ Deretter trykket jeg på registrer fravær
 
 
 
-* **Se en oversikt over FAQ**, slik at du kan trykke deg inn på spørsmål du lurer på   // 9   
+* **Se en oversikt over FAQ**, slik at du kan trykke deg inn på spørsmål du lurer på   
 
 Scenario 1: Se en oversikt over FAQ/trykke på et "hjelpespørsmål"  
 Gitt at jeg er en admin  
