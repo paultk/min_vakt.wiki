@@ -1,3 +1,5 @@
+[Opp](https://github.com/paultk/min_vakt/wiki/System)  
+***
 ## database_classes
 * [Avdeling](https://github.com/paultk/min_vakt/wiki/Avdeling)
 * [Bruker](https://github.com/paultk/min_vakt/wiki/BrukerDiagram)
