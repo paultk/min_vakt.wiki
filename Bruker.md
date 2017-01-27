@@ -21,7 +21,7 @@ Gitt at jeg er en bruker og har tilføyd brukernavn og passord
 Når jeg trykker "Husk meg"  
 Vil loggin informasjonen være fylt inn fra før av neste gang du logger inn  
 Slik at du slipper å skrive inn info igjen  
-
+***
 * **Se en oversikt over vaktene**, slik at jeg kan få en oversikt over mine vakter // 2  
 
 Scenario 1: Se oversikt over vaktene  
@@ -46,7 +46,7 @@ Slik at administrator kan få en melding om ønsket og eventuelt bytte om vakten
 
 Scenario 4: Se oversikt over vaktne/bytte fra en vakt til en uspesifikk annen  
 Samme som Scenario 1, bare at "til vakt"-feltet står tomt.  
-
+***
 * **Se en oversikt over brukere**, slik at jeg kan finne kontaktinformasjon og oversikt over mine kolleger   //  
 
 Scenario 1: Se en oversikt over brukere/søke etter bruker  
@@ -56,7 +56,7 @@ Vil jeg kun få opp brukerinformasjon til de som har et navn som stemmer overens
 Sånn at jeg kan hente ut den informasjonen jeg trenger  
 
  
-
+***
 * **Se en oversikt over tilgjengelige vakter og muligheten til å legge ut en vakt**, slik at jeg potensielt kan registrere meg/registrere (på) en tilgjengelig vakt  // 4  
 
 Scenario 1: Se en oversikt over tilgjengelige vakter og en månedskalender// Spør Nils angående todelt side  
@@ -66,7 +66,7 @@ Vil jeg få opp informasjon om tilgjengelige vakter den dagen
 Så kan jeg registrere meg på en tilgjengelig vakt  
 
 Scenario 2: 
-
+***
 * **Se en oversikt over din egen profil**, slik at du kan få oversikt, samt muligheten til å redigere noe av informasjonen  // 9   
 
 Scenario 1: Se en oversikt over din egen profil/redigere  
@@ -74,12 +74,12 @@ Gitt at jeg er en bruker
 Når jeg trykker på "Rediger profil"  
 Vil jeg få muligheten til å redigere på noe av informasjonen  
 Slik at jeg kan fylle inn oppdatert informasjonen på min profil   
-
+***
 * **Se oversikt over ansattes info**, slik at jeg kan få kontakt med de jeg trenger // 6  
 
 Scenario 1: 
 
-
+***
 * **Melde ønske om å bytte vakt**, slik at administratoren får beskjed om at jeg vil bytte vakten min //  
 
 Scenario 1: Bytte fra en vakt til en spesifikk annen  
@@ -101,7 +101,7 @@ Scenario 1: Se en oversikt over FAQ/trykke på et "hjelpespørsmål"
 Gitt at jeg er en admin  
 Når jeg trykker på et "hjelpespørsmål"  
 Vil jeg få opp informasjon som omhandler det spørsmålet
-Sånn at jeg kan lære meg det  
-
+Sånn at jeg kan lese meg opp på instrukser om systemet  
+***
 
 
