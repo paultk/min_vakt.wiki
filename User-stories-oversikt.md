@@ -1,4 +1,4 @@
-[Opp](https://github.com/paultk/min_vakt/Krav)  
+[Opp](https://github.com/paultk/min_vakt/wiki/Krav)  
 ***
 
 * [Admin](https://github.com/paultk/min_vakt/wiki/Admin)
