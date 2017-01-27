@@ -16,6 +16,7 @@
 * [BrukerController](https://github.com/paultk/min_vakt/wiki/BrukerController)
 * [BrukerVaktController](https://github.com/paultk/min_vakt/wiki/BrukerVaktController)
 * [FravaerController](https://github.com/paultk/min_vakt/wiki/FravaerController)
+* [MeldingController](https://github.com/paultk/min_vakt/wiki/MeldingController)
 * [OvertidController](https://github.com/paultk/min_vakt/wiki/OvertidController)
 * [PassordController](https://github.com/paultk/min_vakt/wiki/PassordController)
 * [StillingController](https://github.com/paultk/min_vakt/wiki/StillingController)
