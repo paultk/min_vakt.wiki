@@ -28,4 +28,4 @@ De samme testpersonene ble brukt til det samme systemet, bare på forskjellige s
 
 //Validering av brukertestene:
 
-I den grad om brukertestene var pålitelige er vanskelig å vurdere, men ettersom test-personene var gode venner, føler vi at vi fikk en høy grad av ærlig kritikk.
+I den grad om brukertestene var gyldig er vanskelig å vurdere, men ettersom test-personene var gode venner, føler vi at vi fikk en høy grad av ærlig kritikk.
