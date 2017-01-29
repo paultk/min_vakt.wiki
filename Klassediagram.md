@@ -26,6 +26,7 @@
 * [StillingController](https://github.com/paultk/min_vakt/wiki/StillingController)
 * [TilgjengelighetController](https://github.com/paultk/min_vakt/wiki/TilgjengelighetController)
 * [VaktController](https://github.com/paultk/min_vakt/wiki/VaktController)
+* [VaktBytteController](https://github.com/paultk/min_vakt/wiki/VaktBytteController)
 
 ## security
 * [Authentication](https://github.com/paultk/min_vakt/wiki/Authentication)
