@@ -2,7 +2,7 @@
 ***
 ### **Som bruker ønsker jeg å...:**
 
-* **Logge inn**, slik at jeg får tilgang til systemet //Slide 1  
+* **Logge inn**, slik at jeg får tilgang til systemet  
 
 Scenario 1: logge inn  
 Gitt at jeg er en admin og har tilføyd brukernavn og passord  
@@ -22,25 +22,21 @@ Når jeg trykker "Husk meg"
 Vil loggin informasjonen være fylt inn fra før av neste gang du logger inn  
 Slik at du slipper å skrive inn info igjen  
 ***
-* **Se en oversikt over vaktene**, slik at jeg kan få en oversikt over alle de ansattes vakter // 2  
+* **Se en oversikt over vaktliste**, slik at jeg kan få en oversikt over alle de ansattes vakter og tilgjengelighet    
 
 Scenario 1: Se oversikt over vaktene  
 Gitt at jeg er admin  
-Når jeg trykker på ett datofelt  
-Får jeg informasjon over alle vakter og muligheten til å registrere fravær, ?, ?  
-Så sender jeg informasjon til systemet  
+Når jeg bytter dato med piltastene    
+Får jeg informasjon over alle vakter, samt de forskjellige tilgjengelighetene på den dagen  
+Så kan jeg bruke denne informasjonen til diverse    
 
 Scenario 2: Se oversikt over vaktene/legg ut vakt  
 Gitt at jeg er en admin  
-Når jeg trykker på "Legg ut vakt"  
-Vil jeg blir sendt til en egen "Lag vaktliste" side  
-Hvor admin kan registrere ny vaktliste  
+Når jeg trykker på "Registrer skift"  
+Vil informasjonen jeg har lagt til under "Registrer vakt"    
+Bli registrert som en ny vakt    
 
-Scenario 3: Se oversikt over vaktene/vis profil  
-Gitt at jeg er en admin  
-Når jeg trykker på profil ikonet  
-Vil jeg bli sendt til en egen "profil side"  
-Hvor jeg kan konfigurere min egen profil  
+Scenario 3: Se oversikt over vaktene/legg ut tilgjengelighet
 
 Scenario 4: ...
 ***
