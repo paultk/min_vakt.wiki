@@ -1,6 +1,6 @@
 [Opp](https://github.com/paultk/min_vakt/wiki/System)  
 ***
-Sikkerheten i systemet er ivaretatt via Spring Web Security-rammeverket. Sikkerheten består av to hovedkomponenter, passordsystemet og session-validering. I tillegg bruker alle SQL-forespørsler prepared statements for å unngå SQL injection. Angular 2 beskytter automatisk mot XSS (Cross-Site Scripting).
+Sikkerheten i systemet består av to hovedkomponenter, passordsystemet og token-validering. I tillegg bruker alle SQL-forespørsler prepared statements for å unngå SQL injection. Angular 2 beskytter automatisk mot XSS (Cross-Site Scripting).
 
 PASSORD  
 -- Forklaring av uttrykk --  
@@ -12,3 +12,5 @@ Passordsystemet håndteres i stor grad via klassen PasswordEncoderGenerator.java
 Passord må være på følgende form, slik beskrevet av klienten: "minst 8 tegn som består av store og små bokstaver og inneholde to spesialtegn." Dette sjekkes med hjelp av et regex-mønster som ligger i PasswordEncoderGenerator. Før et passord blir satt eller endres, sammenlignes det med dette mønsteret for å garantere at kravene er oppfylt.  
 
 Når et passord lagres, generes en tilfeldig 128-bit salt, som i tur brukes sammen med passordet for å generere en 256-bit hash via algoritmen "PBKDF2WithHmacSHA1" (PBKDF2 with HMAC SHA-1). Hash-en og salt-en returneres som byte-arrays, som så oversettes til strings på heksadesimal form (for å forkorte lengden). Hash-en og salt-en lagres så i databasen i passord-tabellen, sammen med en passord-id for å opprette en kobling med bruker-tabellen. Når en bruker forsøker å logge inn, hentes brukerens salt fra databasen og hashes sammen med det oppgitte passordet. Den resulterende hash-en sammenlignes med den i databasen, og kun hvis de matcher perfekt vil innlogging tillates.
+
+Tokensystemet benytter en Java-implementasjon av [JSON web token](https://github.com/auth0/java-jwt). Tokenet genereres fra brukernavnet, brukerens administratorstatus, en timeout og et hemmelig ord vi har valgt. Dette kombineres til en tekststreng, som sendes til klienten. Denne strengen må sendes inn med alle requests til serveren, og strengen sjekkes da for å verifisere at tokenet er gyldig.
