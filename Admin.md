@@ -36,8 +36,6 @@ Når jeg trykker på "Registrer skift"
 Vil informasjonen jeg har lagt til under "Registrer vakt"    
 Bli registrert som en ny vakt    
 
-Scenario 3: Se oversikt over vaktene/legg ut tilgjengelighet
-
 Scenario 4: ...
 ***
 * **Se en oversikt over brukere**, slik at jeg kan finne/redigere kontaktinformasjon og oversikt over de ansatte   //  
