@@ -22,7 +22,7 @@ Når jeg trykker "Husk meg"
 Vil loggin informasjonen være fylt inn fra før av neste gang du logger inn  
 Slik at du slipper å skrive inn info igjen  
 ***
-* **Se en oversikt over vaktene**, slik at jeg kan få en oversikt over mine vakter // 2  
+* **Se en oversikt over vaktene**, slik at jeg kan få en oversikt over mine vakter  
 
 Scenario 1: Se oversikt over vaktene  
 Gitt at jeg er bruker  
