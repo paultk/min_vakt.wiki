@@ -12,6 +12,7 @@
 * [Stilling](https://github.com/paultk/min_vakt/wiki/Stilling)
 * [Tilgjengelighet](https://github.com/paultk/min_vakt/wiki/Tilgjengelighet)
 * [Vakt](https://github.com/paultk/min_vakt/wiki/Vakt)
+* [VaktBytte](https://github.com/paultk/min_vakt/wiki/VaktBytte)
 * [VaktMedBruker](https://github.com/paultk/min_vakt/wiki/VaktMedBruker)
 
 ## rest_controllers
