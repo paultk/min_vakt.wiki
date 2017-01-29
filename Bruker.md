@@ -2,7 +2,7 @@
 ***
 ### **Som bruker ønsker jeg å...:**
 
-* **Logge inn**, slik at jeg får tilgang til systemet //Slide 1  
+* **Logge inn**, slik at jeg får tilgang til systemet 
 
 Scenario 1: logge inn  
 Gitt at jeg er bruker og har tilføyd brukernavn og passord  
@@ -30,16 +30,15 @@ Når jeg bytter dato med piltastene
 Får jeg informasjon over alle vakter, samt de forskjellige tilgjengelighetene på den dagen  
 Så kan jeg bruke denne informasjonen til diverse    
 
-Scenario 2: Se oversikt over vaktene/legg ut tilgjengelighet
-
-Scenario 3: Se oversikt over vaktene/melde ønske om å bytte vakt  
+Scenario 2: Se oversikt over vaktene/bytte vakt   
 Gitt at jeg er en bruker  
-Når jeg trykker på "Meld ønske om å byte vakt"-knappen  
-Vil en popupskjerm dukke opp med to kalendere, en hvor man velger vakten man vil bytte fra
-og en hvor man velger vakten man vil bytte til, i tillegg til et utfyllingsskjema med
-tilleggsinformasjon.  
-Slik at administrator kan få en melding om ønsket og eventuelt bytte om vaktene.  
+Når jeg trykker på "Bytt vakt"-knappen  
+Vil jeg sende en forespørsel om vaktbytte med brukeren jeg har valgt i drop down menyen til admin  
 
+Scenario 3: Se oversikt over vaktene/legg ut tilgjengelighet
+Gitt at jeg er en bruker  
+Når jeg trykker på "Registrer" -knappen  
+Vil jeg registrere min tilgjengelighet mellom de to tidspunktene jeg har valgt i fra og til  
 
 ***
 * **Se en oversikt over brukere**, slik at jeg kan finne kontaktinformasjon og oversikt over mine kolleger   //  
